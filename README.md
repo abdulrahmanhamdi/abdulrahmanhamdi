@@ -1,14 +1,24 @@
 <div align="center">
 
+<!-- Header: local animated SVG (assets/header-*.svg), no external server needed -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=200&section=header&text=Abdulrahman%20Hamdi&fontSize=42&fontColor=c9d1d9&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineer%20%7C%20MSc%20Student%20%7C%20AI%20Engineer%20%7C%20Author&descAlignY=55&descSize=16" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f2f2f2,50:dee2e6,100:f2f2f2&height=200&section=header&text=Abdulrahman%20Hamdi&fontSize=42&fontColor=212529&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineer%20%7C%20MSc%20Student%20%7C%20AI%20Engineer%20%7C%20Author&descAlignY=55&descSize=16" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f2f2f2,50:dee2e6,100:f2f2f2&height=200&section=header&text=Abdulrahman%20Hamdi&fontSize=42&fontColor=212529&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineer%20%7C%20MSc%20Student%20%7C%20AI%20Engineer%20%7C%20Author&descAlignY=55&descSize=16" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header-light.svg" alt="Abdulrahman Hamdi - Computer Engineer, MSc Student, AI Engineer, Author" width="100%"/>
 </picture>
 
 <a href="https://github.com/abdulrahmanhamdi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Computer+Engineer+%7C+MSc+Student;Full-Stack+%26+AI+Developer;Published+Author+of+Three+Books;Ranked+1st+in+Department%2C+Sivas+Cumhuriyet+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=700&lines=Building+AI-powered+products+for+the+real+world;Backend+Developer+%40+Yukatech;Published+Author+of+Three+Books;Currently+pursuing+MSc+at+Gebze+Technical+University" alt="Typing SVG" />
 </a>
+
+<p>
+  <a href="#about-me">About</a> &nbsp;•&nbsp;
+  <a href="#experience">Experience</a> &nbsp;•&nbsp;
+  <a href="#publications-and-teaching">Publications</a> &nbsp;•&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;•&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;•&nbsp;
+  <a href="#connect-with-me">Contact</a>
+</p>
 
 <p>
 A multidisciplinary Software and AI Engineer, ranked 1st in my department at Sivas Cumhuriyet University
@@ -32,7 +42,7 @@ code maintainability, and creating high-performance, data-driven digital product
 ## About Me
 
 - Computer Engineer, ranked 1st in department at Sivas Cumhuriyet University (2021-2025)
-- MSc Student in Computer Engineering at Gebze Technical University (2026-2028, expected)
+- MSc Student in Computer Engineering at Gebze Technical University (2026 - Present)
 - AI Engineer specializing in Deep Learning, Computer Vision, and production model deployment
 - Full-Stack Developer across Node.js, Next.js, Go, and Django ecosystems
 - Published author of three books, and co-author of a peer-reviewed research paper
@@ -245,9 +255,9 @@ code maintainability, and creating high-performance, data-driven digital product
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=100&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f2f2f2,50:dee2e6,100:f2f2f2&height=100&section=footer" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f2f2f2,50:dee2e6,100:f2f2f2&height=100&section=footer" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-light.svg" alt="" width="100%"/>
 </picture>
 
 <i>Building. Learning. Teaching. Creating.</i>
