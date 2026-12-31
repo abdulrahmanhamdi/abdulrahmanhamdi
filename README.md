@@ -7,17 +7,17 @@
   <img src="./assets/header-light.svg" alt="Abdulrahman Hamdi - Computer Engineer, MSc Student, AI Engineer, Author" width="100%"/>
 </picture>
 
-<a href="https://github.com/abdulrahmanhamdi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0EA5E9&center=true&vCenter=true&width=700&lines=Building+AI-powered+products+for+the+real+world;Backend+Developer+%40+Yukatech;Published+Author+of+Three+Books;Currently+pursuing+MSc+at+Gebze+Technical+University" alt="Typing SVG" />
-</a>
+<!-- Animated tagline (local SVG, no external server) -->
+<img src="./assets/tagline.svg" alt="Building AI-powered products for the real world | Backend Developer @ Yukatech | Published Author of Three Books | MSc Student at Gebze Technical University" width="800" />
 
+<!-- Navigation buttons (local SVG icons, clickable) -->
 <p>
-  <a href="#about-me">About</a> &nbsp;•&nbsp;
-  <a href="#experience">Experience</a> &nbsp;•&nbsp;
-  <a href="#publications-and-teaching">Publications</a> &nbsp;•&nbsp;
-  <a href="#tech-stack">Tech Stack</a> &nbsp;•&nbsp;
-  <a href="#github-activity">Activity</a> &nbsp;•&nbsp;
-  <a href="#connect-with-me">Contact</a>
+  <a href="#about-me"><img src="./assets/nav-about.svg" alt="About" height="40" /></a>
+  <a href="#experience"><img src="./assets/nav-experience.svg" alt="Experience" height="40" /></a>
+  <a href="#publications-and-teaching"><img src="./assets/nav-publications.svg" alt="Publications" height="40" /></a>
+  <a href="#tech-stack"><img src="./assets/nav-stack.svg" alt="Tech Stack" height="40" /></a>
+  <a href="#github-activity"><img src="./assets/nav-activity.svg" alt="Activity" height="40" /></a>
+  <a href="#connect-with-me"><img src="./assets/nav-contact.svg" alt="Contact" height="40" /></a>
 </p>
 
 <p>
